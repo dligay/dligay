@@ -30,5 +30,5 @@ Finds the cheapest Active Directory changes that cut off attack paths to Domain 
 
 ## Now
 
-- Testing ShadowCut-AD against real SharpHound collections in a lab
-- Working through red team and blue team labs
+- Next for ShadowCut-AD: validation on real SharpHound collections in a lab
+- Working through red team and TryHackMe labs
