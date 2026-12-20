@@ -1,6 +1,8 @@
 <h1 align="center">Daniel Ligay</h1>
 
-<p align="center">Systems &amp; Security Engineering · Active Directory · Attack-path analysis</p>
+<p align="center"><b>I find the shortest way to Domain Admin, then the cheapest way to close it.</b></p>
+
+<p align="center">IT Engineer moving into cybersecurity · Active Directory · Windows Server · Attack-path analysis</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=EF4444" alt="Python">
@@ -12,16 +14,21 @@
 
 ---
 
-### Featured: [ShadowCut-AD](https://github.com/dligay/shadowcut-ad)
+## ShadowCut-AD
 
 Finds the cheapest Active Directory changes that cut off attack paths to Domain Admins, and generates reviewable PowerShell.
+
+<p align="center">
+  <a href="https://github.com/dligay/shadowcut-ad"><img src="demo.gif" width="820" alt="ShadowCut-AD demo: attack paths, the plan and the generated PowerShell"></a>
+</p>
 
 - SharpHound ingestion and synthetic AD graphs
 - Greedy, ML-ranked and exact MILP strategies, benchmarked against each other
 - `remediate.ps1` / `rollback.ps1` with `-WhatIf` by default
 
-![tests](https://github.com/dligay/shadowcut-ad/actions/workflows/tests.yml/badge.svg)
+[**Explore the project →**](https://github.com/dligay/shadowcut-ad) ![tests](https://github.com/dligay/shadowcut-ad/actions/workflows/tests.yml/badge.svg)
 
-### Now
+## Now
 
-Building hands-on experience in IT engineering and working toward a career in cybersecurity.
+- Testing ShadowCut-AD against real SharpHound collections in a lab
+- Working through red team and blue team labs
